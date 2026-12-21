@@ -1,12 +1,12 @@
 {
   "latest": {
+    "file": "2026-12-21.json",
+    "timestamp": "2026-12-21T00:01:19.732Z",
+    "version": "8.1.14"
+  },
+  "previous": {
     "file": "2026-12-14.json",
     "timestamp": "2026-12-14T00:01:57.655Z",
     "version": "8.1.13"
-  },
-  "previous": {
-    "file": "2026-12-07.json",
-    "timestamp": "2026-12-07T00:01:29.907Z",
-    "version": "8.1.12"
   }
 }
